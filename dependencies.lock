@@ -1,0 +1,26 @@
+dependencies:
+  idf:
+    source:
+      type: idf
+    version: 6.1.0
+  lovyan03/lovyangfx:
+    component_hash: 97b8d2c9d0b1cbb2b5e96ba74778ae9d5dea2142740fa55e245bded4db9b3f96
+    dependencies: []
+    source:
+      git: https://github.com/lovyan03/LovyanGFX.git
+      path: .
+      type: git
+    version: dd228d15a03900ce658fd62e120dc7cc489915dd
+  lvgl/lvgl:
+    dependencies: []
+    source:
+      path: components/lvgl__lvgl
+      type: local
+    version: 9.5.0
+direct_dependencies:
+- idf
+- lovyan03/lovyangfx
+- lvgl/lvgl
+manifest_hash: fce30f6d6aeea8160291166bcfe1680021ab328abf2d1f1391bc4aa6794e5070
+target: esp32s3
+version: 3.0.0
