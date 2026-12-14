@@ -6,4 +6,5 @@ idf_component_register(SRCS "main.cpp"
                             "lvgl/LvglManager.cpp"
                             "espNow/EspNow.cpp"
                             "ui/TelemetryUI.cpp"
+                            "mpu6050/mpu6050.cpp"
                             INCLUDE_DIRS ".")

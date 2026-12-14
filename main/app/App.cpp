@@ -24,6 +24,11 @@ bool App::init() {
     return false;
   }
 
+  if (!mpu_.init()) {
+    ESP_LOGE(kTag, "Failed to initialize MPU6050");
+    return false;
+  }
+
   return true;
 }
 

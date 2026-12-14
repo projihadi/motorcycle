@@ -2,8 +2,9 @@
 dependencies:
   ## Required IDF version
   idf:
-    version: ">=4.1.0"
-  lvgl/lvgl: "*"
+    version: '>=4.1.0'
+  lvgl/lvgl: '*'
   lovyan03/lovyangfx:
     git: https://github.com/lovyan03/LovyanGFX.git
     version: master
+  esp-idf-lib/mpu6050: '*'
